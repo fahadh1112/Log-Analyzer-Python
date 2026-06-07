@@ -1,0 +1,33 @@
+
+================================
+LOG ANALYZER REPORT
+================================
+
+Failed Events Found: 1775
+
+Authentication Failures: 18
+
+Suspicious Events Captured: 1775
+
+
+===== Suspicious Events =====
+Aug 07 08:39:21 Kali systemd[1]: Failed to read SMBIOS type #11 object 0, ignoring: Bad message
+Aug 07 08:39:27 Kali wireplumber[834]: default: Failed to get percentage from UPower: org.freedesktop.DBus.Error.NameHasNoOwner
+Aug 07 08:42:58 Kali lightdm[802]: pam_systemd(lightdm-greeter:session): Failed to release session: Transport endpoint is not connected
+Aug 07 08:42:58 Kali lightdm[915]: Failed to write utmpx: No such file or directory
+Aug 07 08:43:00 Kali colord[1286]: failed to get edid data: EDID length is too small
+Aug 07 08:43:01 Kali dbus-daemon[584]: [system] Activation via systemd failed for unit 'dbus-org.freedesktop.Avahi.service': Unit dbus-org.freedesktop.Avahi.service not found.
+Aug 07 08:43:01 Kali dbus-daemon[584]: [system] Activation via systemd failed for unit 'dbus-org.freedesktop.Avahi.service': Unit dbus-org.freedesktop.Avahi.service not found.
+Aug 07 08:43:01 Kali dbus-daemon[584]: [system] Activation via systemd failed for unit 'dbus-org.bluez.service': Unit dbus-org.bluez.service not found.
+Aug 07 08:57:47 Kali dbus-daemon[584]: [system] Activation via systemd failed for unit 'dbus-org.freedesktop.Avahi.service': Unit dbus-org.freedesktop.Avahi.service not found.
+Aug 07 09:06:04 Kali systemd[1]: systemd-udevd.service: Failed with result 'watchdog'.
+Aug 07 09:16:38 Kali systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+Aug 07 09:21:38 Kali systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+Aug 07 09:21:38 Kali systemd[1]: systemd-udevd.service: Failed with result 'watchdog'.
+Aug 07 09:25:17 Kali systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+Aug 07 09:25:17 Kali systemd[1]: systemd-udevd.service: Failed with result 'watchdog'.
+Aug 07 09:25:17 Kali systemd[1]: systemd-logind.service: Failed with result 'watchdog'.
+Aug 07 20:41:12 Kali systemd[1]: Failed to read SMBIOS type #11 object 0, ignoring: Bad message
+Aug 07 20:41:18 Kali wireplumber[829]: default: Failed to get percentage from UPower: org.freedesktop.DBus.Error.NameHasNoOwner
+Aug 07 20:41:56 Kali lightdm[797]: pam_systemd(lightdm-greeter:session): Failed to release session: Transport endpoint is not connected
+Aug 07 20:41:57 Kali lightdm[906]: Failed to write utmpx: No such file or directory
